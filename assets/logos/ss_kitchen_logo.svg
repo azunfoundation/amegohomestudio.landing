@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 225" width="225" height="225">
+  <!-- Rounded white card background -->
+  <rect width="225" height="225" rx="36" fill="#ffffff" />
+  
+  <!-- Stylized SS logo icon -->
+  <g transform="translate(0, -5)">
+    <!-- Overlapping sleek curve lines resembling cabinet handles/profile -->
+    <path d="M 80 75 
+             C 60 75, 60 105, 80 105 
+             C 100 105, 100 135, 80 135
+             C 60 135, 60 120, 60 120" 
+          fill="none" stroke="#E8471C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <path d="M 145 75 
+             C 125 75, 125 105, 145 105 
+             C 165 105, 165 135, 145 135
+             C 125 135, 125 120, 125 120" 
+          fill="none" stroke="#2C3E50" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Text Label -->
+  <text x="112.5" y="178" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="4" fill="#2C3E50" text-anchor="middle">SS KITCHEN</text>
+  <text x="112.5" y="196" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.5" fill="#E8471C" text-anchor="middle">PREMIUM CABINETS</text>
+</svg>
